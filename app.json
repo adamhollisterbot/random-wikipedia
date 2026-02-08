@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "randomWikipedia",
-    "slug": "randomWikipedia",
+    "name": "random-wikipedia",
+    "slug": "random-wikipedia",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
